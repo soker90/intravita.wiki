@@ -10,7 +10,7 @@ Y a continuación escribe lo siguiente:
 
 `<Connector SSLEnabled="true" acceptCount="100" clientAuth="false"
     disableUploadTimeout="true" enableLookups="false" maxThreads="25"
-    port="8443" keystoreFile="/home/edu/Proyectos/intravita/keystore.p12" keystorePass="intravita"
+    port="8443" keystoreFile="/rutaproyecto/intravita/keystore.p12" keystorePass="intravita"
     protocol="org.apache.coyote.http11.Http11NioProtocol" scheme="https"
     secure="true" sslProtocol="TLS" />`
 
