@@ -14,4 +14,7 @@ Y a continuación escribe lo siguiente:
     protocol="org.apache.coyote.http11.Http11NioProtocol" scheme="https"
     secure="true" sslProtocol="TLS" />`
 
+En IntelliJ:
+![](http://pix.toile-libre.org/upload/original/1507538148.png)
+
 Guarda y al reiniciar tomcat ya podrás acceder a la aplicación con https mediante la url [https://localhost:8443](https://localhost:8443)
